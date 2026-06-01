@@ -22,8 +22,35 @@ body {
     background-size: cover;     
     background-position: center;  
     background-attachment: fixed;
-    background-repeat: no-repeat; 
+    overflow-y: auto;
+    background-repeat: no-repeat;
+    
 }
-
-
-
+    
+.carre{ height: 200px;
+    width: 400px; 
+    
+    position: absolute;
+    top: 300px;
+    left: 83px;
+    border-radius: 20px;
+    border: red 20px; 
+    background-color: rgba(255, 255, 255, 0.15); 
+    backdrop-filter: blur(10px); 
+border: 1px solid rgba(0, 0, 0, 0.4); /* Une fine ligne noire semi-transparente */
+font-family: "Courier New", cursive;
+    text-align: center;
+    font-weight: 400px ;
+padding: 20px; 
+    display: flex ;
+    flex-direction: column;
+    align-items: center;
+    
+    
+    
+}
+.pdp { 
+    width: 169px;
+    height: auto;
+    border-radius: 50%;
+}
